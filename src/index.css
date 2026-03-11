@@ -1,0 +1,17 @@
+:root {
+  background-color: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  place-items: center;
+  overflow: hidden;
+}
+
+#root {
+  width: 100%;
+}

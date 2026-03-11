@@ -1,0 +1,150 @@
+/* ບັງຄັບໃຫ້ Browser ເຂົ້າໃຈວ່າເປັນ Light Mode ເທົ່ານັ້ນ */
+:root {
+  color-scheme: light !important;
+}
+
+/* ບັງຄັບສີພື້ນ Body ຄືນໃໝ່ */
+body {
+  background-color: white !important;
+  background-image: none !important;
+}
+
+* {
+  font-family: 'Phetsarath', sans-serif !important;
+  box-sizing: border-box;
+}
+
+.main-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100vw;
+  background: #ffffff !important;
+  /* ບັງຄັບໃຫ້ຂາວ */
+  overflow: hidden;
+  position: relative;
+}
+
+.cake-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  position: relative;
+}
+
+.cake-box {
+  position: relative;
+  width: 95vw;
+  max-width: 600px;
+  z-index: 2;
+  /* ເຄັກຢູ່ຊັ້ນລຸ່ມ */
+}
+
+.cake-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ລະບົບຊ່ອງຈົດໝາຍ - ປັບໃຫ້ລອຍເທິງເຄັກ */
+.envelope-container {
+  position: absolute;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.5s ease;
+  z-index: 100;
+  /* ໃຫ້ຢູ່ເທິງເຄັກ (z-index: 2) ແນ່ນອນ */
+}
+
+/* ຕອນໂຜ່ຂຶ້ນມາ (ໃຫ້ລອຍຢູ່ກາງເຄັກເລີຍ) */
+.envelope-container.mail-small {
+  width: 120px;
+  bottom: 45%;
+}
+
+/* ຕອນຂະຫຍາຍ (ກ່ອນເປີດ) */
+.envelope-container.mail-big {
+  width: 320px;
+  bottom: 35%;
+}
+
+/* ຕອນເປີດອ່ານ (ໃຫຍ່ເຕັມຕາ) */
+.envelope-container.mail-open {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(255, 255, 255, 0.98);
+  /* ພື້ນຫຼັງຂາວຈາງໆ */
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.envelope-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.envelope-img-asset {
+  width: 100%;
+  height: auto;
+  max-width: 600px;
+  filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.15));
+}
+
+/* ໃຫ້ຮູບຕອນເປີດອ່ານ ໃຫຍ່ຂຶ້ນອີກຕາມທີ່ເຈົ້າຕ້ອງການ */
+.envelope-img-asset.open-img {
+  max-width: 95vw;
+  transform: scale(1.05);
+  /* ເພີ່ມຂະໜາດເລັກນ້ອຍ */
+}
+
+/* --------------------------------- */
+/* ສ່ວນປະກອບອື່ນໆ (ຄືເກົ່າ) */
+.candle-item {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  width: 14%;
+  pointer-events: none;
+}
+
+.candle-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.fire-img {
+  width: 150%;
+  height: auto;
+  margin-bottom: -90%;
+  z-index: 3;
+  filter: drop-shadow(0 0 12px rgba(255, 140, 0, 0.7));
+  pointer-events: none;
+}
+
+.candle-img-asset {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.instruction-text-simple {
+  margin-top: 20px;
+  /* ຫຍັບລົງມາໜ້ອຍໜຶ່ງບໍ່ໃຫ້ບັງຈົດໝາຍ */
+  font-size: 1.3rem;
+  color: #ff4d6d;
+  font-weight: 700;
+  text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.8);
+  z-index: 10;
+}
